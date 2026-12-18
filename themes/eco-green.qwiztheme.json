@@ -1,0 +1,44 @@
+{
+  "format": "qwiztheme",
+  "schemaVersion": 1,
+  "id": "eco-green",
+  "name": "Эко-зелёная",
+  "author": "QwizМЭШ",
+  "version": "1.0.0",
+  "description": "Свежая светлая палитра с природным зелёным акцентом",
+  "tags": ["light", "eco", "nature", "clean"],
+  "mode": "light",
+  "colors": {
+    "bg1": "#f0f8f2",
+    "bg2": "#dcefe2",
+    "sidebar": "#ffffff",
+    "card": "#ffffff",
+    "cardHover": "#f0faf3",
+    "border": "#b8d8c2",
+    "borderHover": "#8ec49e",
+    "primary": "#2e9e5b",
+    "primarySoft": "#3fb96d",
+    "accentBg": "#d7efde",
+    "text": "#0f2a18",
+    "muted": "#5a7a64",
+    "divider": "#d4e8da",
+    "grade5": "#2e9e5b",
+    "grade4": "#3a86c9",
+    "grade3": "#e69100",
+    "grade2": "#d94848",
+    "replacedBg": "#e07b39"
+  },
+  "effects": {
+    "glassBlur": 14,
+    "cardRadius": 16,
+    "cardOpacity": 0.9,
+    "ambientGlow": true,
+    "liquidGlass": false
+  },
+  "wallpaper": {
+    "type": "none",
+    "url": "",
+    "opacity": 0.35,
+    "playbackRate": 0.6
+  }
+}

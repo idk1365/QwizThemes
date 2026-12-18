@@ -1,5 +1,49 @@
 [
   {
+    "id": "gta-iv",
+    "name": "GTA IV · Liberty City",
+    "author": "QwizМЭШ",
+    "version": "1.0.0",
+    "description": "Атмосфера мрачного Либерти-Сити: графитовый асфальт, стальной HUD и фирменное янтарно-золотое свечение GTA IV",
+    "tags": ["dark", "gta", "gaming", "liberty-city"],
+    "mode": "dark",
+    "previewColors": ["#17191c", "#1f2226", "#d98a2b", "#f0ab4d"],
+    "downloadUrl": "https://raw.githubusercontent.com/idk1365/QwizThemes/main/themes/gta-iv.qwiztheme.json"
+  },
+  {
+    "id": "sakura-glass",
+    "name": "Sakura Glass (Light)",
+    "author": "idk1365",
+    "version": "2.1.0",
+    "description": "Ультра-прозрачное светлое жидкое стекло поверх размытого видео сакуры и молний",
+    "tags": ["light", "sakura", "video", "liquid-glass"],
+    "mode": "light",
+    "previewColors": ["#fff3f7", "#ffffff", "#e11d48", "#f43f5e"],
+    "downloadUrl": "https://raw.githubusercontent.com/idk1365/QwizThemes/main/themes/sakura-glass.qwiztheme.json"
+  },
+  {
+    "id": "sakura-glass-dark",
+    "name": "Sakura Glass (Dark)",
+    "author": "idk1365",
+    "version": "2.1.0",
+    "description": "Ультра-прозрачное тёмное жидкое стекло с ночной сакурой, молниями и глубоким преломлением",
+    "tags": ["dark", "sakura", "video", "liquid-glass"],
+    "mode": "dark",
+    "previewColors": ["#140818", "#24112d", "#ec4899", "#f9a8d4"],
+    "downloadUrl": "https://raw.githubusercontent.com/idk1365/QwizThemes/main/themes/sakura-glass-dark.qwiztheme.json"
+  },
+  {
+    "id": "eco-green",
+    "name": "Эко-зелёная",
+    "author": "QwizМЭШ",
+    "version": "1.0.0",
+    "description": "Свежая светлая палитра с природным зелёным акцентом",
+    "tags": ["light", "eco", "nature", "clean"],
+    "mode": "light",
+    "previewColors": ["#f0f8f2", "#ffffff", "#2e9e5b", "#3fb96d"],
+    "downloadUrl": "https://raw.githubusercontent.com/idk1365/QwizThemes/main/themes/eco-green.qwiztheme.json"
+  },
+  {
     "id": "cyberpunk-neon",
     "name": "Cyberpunk Neon",
     "author": "idk1365",
@@ -20,17 +64,6 @@
     "mode": "dark",
     "previewColors": ["#000000", "#111116", "#8b5cf6", "#a78bfa"],
     "downloadUrl": "https://raw.githubusercontent.com/idk1365/QwizThemes/main/themes/amoled-obsidian.qwiztheme.json"
-  },
-  {
-    "id": "sakura-glass",
-    "name": "Sakura Glass",
-    "author": "idk1365",
-    "version": "1.0.0",
-    "description": "Светлая весенняя тема с матовым стеклом и оттенками цветущей сакуры",
-    "tags": ["light", "pastel", "glass"],
-    "mode": "light",
-    "previewColors": ["#fff5f7", "#ffffff", "#e11d48", "#f43f5e"],
-    "downloadUrl": "https://raw.githubusercontent.com/idk1365/QwizThemes/main/themes/sakura-glass.qwiztheme.json"
   },
   {
     "id": "nord-frost",

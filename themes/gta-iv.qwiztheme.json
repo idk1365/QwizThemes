@@ -1,0 +1,44 @@
+{
+  "format": "qwiztheme",
+  "schemaVersion": 1,
+  "id": "gta-iv",
+  "name": "GTA IV · Liberty City",
+  "author": "QwizМЭШ",
+  "version": "1.0.0",
+  "description": "Атмосфера мрачного Либерти-Сити: графитовый асфальт, стальной HUD и фирменное янтарно-золотое свечение GTA IV",
+  "tags": ["dark", "gta", "gaming", "liberty-city"],
+  "mode": "dark",
+  "colors": {
+    "bg1": "#17191c",
+    "bg2": "#0b0c0e",
+    "sidebar": "#121417",
+    "card": "#1f2226",
+    "cardHover": "#292d33",
+    "border": "#3b4046",
+    "borderHover": "#d98a2b",
+    "primary": "#d98a2b",
+    "primarySoft": "#f0ab4d",
+    "accentBg": "#2a241b",
+    "text": "#e8e5de",
+    "muted": "#999a95",
+    "divider": "#2a2e33",
+    "grade5": "#5ea86b",
+    "grade4": "#5b8fb8",
+    "grade3": "#e09f3e",
+    "grade2": "#c94a4a",
+    "replacedBg": "#d97724"
+  },
+  "effects": {
+    "glassBlur": 14,
+    "cardRadius": 12,
+    "cardOpacity": 0.92,
+    "ambientGlow": true,
+    "liquidGlass": false
+  },
+  "wallpaper": {
+    "type": "none",
+    "url": "",
+    "opacity": 0.35,
+    "playbackRate": 0.6
+  }
+}
