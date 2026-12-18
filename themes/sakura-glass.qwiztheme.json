@@ -1,0 +1,43 @@
+{
+  "format": "qwiztheme",
+  "schemaVersion": 1,
+  "id": "sakura-glass",
+  "name": "Sakura Glass",
+  "author": "idk1365",
+  "version": "1.0.0",
+  "description": "Светлая весенняя тема с матовым стеклом и оттенками цветущей сакуры",
+  "tags": ["light", "pastel", "glass"],
+  "mode": "light",
+  "colors": {
+    "bg1": "#fff5f7",
+    "bg2": "#ffe4e8",
+    "sidebar": "#ffffff",
+    "card": "#ffffff",
+    "cardHover": "#fff0f3",
+    "border": "#fecdd3",
+    "borderHover": "#fb7185",
+    "primary": "#e11d48",
+    "primarySoft": "#f43f5e",
+    "accentBg": "#ffe4e6",
+    "text": "#2c1118",
+    "muted": "#885362",
+    "divider": "#fce7f3",
+    "grade5": "#16a34a",
+    "grade4": "#2563eb",
+    "grade3": "#d97706",
+    "grade2": "#dc2626",
+    "replacedBg": "#ea580c"
+  },
+  "effects": {
+    "glassBlur": 16,
+    "cardRadius": 18,
+    "cardOpacity": 0.85,
+    "ambientGlow": true
+  },
+  "wallpaper": {
+    "type": "none",
+    "url": "",
+    "opacity": 0.3,
+    "playbackRate": 0.7
+  }
+}

@@ -1,0 +1,61 @@
+name: Validate QwizThemes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate themes and registry.json
+        run: |
+          python - << 'EOF'
+          import json, glob, re, sys
+
+          REQUIRED_COLORS = {
+              "bg1", "bg2", "sidebar", "card", "cardHover",
+              "border", "borderHover", "primary", "primarySoft", "accentBg",
+              "text", "muted", "divider", "grade5", "grade4", "grade3", "grade2", "replacedBg"
+          }
+          HEX_RE = re.compile(r"^#[0-9a-fA-F]{6}$")
+          ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{1,48}$")
+
+          with open("registry.json", "r", encoding="utf-8") as f:
+              registry = json.load(f)
+          assert isinstance(registry, list) and len(registry) > 0, "registry.json must be a non-empty list"
+
+          theme_files = sorted(glob.glob("themes/*.qwiztheme.json"))
+          assert theme_files, "No .qwiztheme.json files found in themes/"
+
+          seen_ids = set()
+          for path in theme_files:
+              with open(path, "r", encoding="utf-8") as f:
+                  data = json.load(f)
+              assert data.get("format") == "qwiztheme", f"{path}: invalid format"
+              assert data.get("schemaVersion") == 1, f"{path}: invalid schemaVersion"
+              tid = data.get("id", "")
+              assert ID_RE.match(tid), f"{path}: invalid id {tid!r}"
+              assert path.endswith(f"/{tid}.qwiztheme.json") or path.endswith(f"\\{tid}.qwiztheme.json"), f"{path}: filename must match id"
+              assert tid not in seen_ids, f"Duplicate id: {tid}"
+              seen_ids.add(tid)
+              assert data.get("mode") in ("dark", "light"), f"{path}: invalid mode"
+              colors = data.get("colors", {})
+              missing = REQUIRED_COLORS - set(colors.keys())
+              assert not missing, f"{path}: missing colors {missing}"
+              for k, v in colors.items():
+                  assert HEX_RE.match(v), f"{path}: color {k}={v!r} must be #RRGGBB"
+              wp = data.get("wallpaper", {})
+              if wp.get("url"):
+                  assert wp["url"].startswith("https://") or wp["url"].startswith("/"), f"{path}: unsafe wallpaper URL"
+
+          reg_ids = {item["id"] for item in registry}
+          assert reg_ids == seen_ids, f"Mismatch between registry.json ({reg_ids}) and themes/ ({seen_ids})"
+          print(f"Validated {len(seen_ids)} QwizThemes successfully.")
+          EOF

@@ -1,0 +1,43 @@
+{
+  "format": "qwiztheme",
+  "schemaVersion": 1,
+  "id": "amoled-obsidian",
+  "name": "AMOLED Obsidian",
+  "author": "idk1365",
+  "version": "1.0.0",
+  "description": "Глубокий чёрный OLED-минимализм с мягкими фиолетовыми акцентами",
+  "tags": ["dark", "amoled", "minimal"],
+  "mode": "dark",
+  "colors": {
+    "bg1": "#000000",
+    "bg2": "#050507",
+    "sidebar": "#09090b",
+    "card": "#111116",
+    "cardHover": "#191922",
+    "border": "#272733",
+    "borderHover": "#a78bfa",
+    "primary": "#8b5cf6",
+    "primarySoft": "#a78bfa",
+    "accentBg": "#1b162e",
+    "text": "#f4f4f5",
+    "muted": "#9ca3af",
+    "divider": "#1f1f29",
+    "grade5": "#4ade80",
+    "grade4": "#60a5fa",
+    "grade3": "#fbbf24",
+    "grade2": "#f87171",
+    "replacedBg": "#fb923c"
+  },
+  "effects": {
+    "glassBlur": 14,
+    "cardRadius": 16,
+    "cardOpacity": 0.9,
+    "ambientGlow": false
+  },
+  "wallpaper": {
+    "type": "none",
+    "url": "",
+    "opacity": 0.3,
+    "playbackRate": 0.7
+  }
+}

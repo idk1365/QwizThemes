@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QwizTheme v1",
+  "type": "object",
+  "required": ["format", "schemaVersion", "id", "name", "author", "version", "mode", "colors"],
+  "properties": {
+    "format": { "const": "qwiztheme" },
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,48}$" },
+    "name": { "type": "string", "minLength": 2, "maxLength": 64 },
+    "author": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "version": { "type": "string", "minLength": 1, "maxLength": 24 },
+    "description": { "type": "string", "maxLength": 240 },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "mode": { "enum": ["dark", "light"] },
+    "colors": {
+      "type": "object",
+      "required": [
+        "bg1", "bg2", "sidebar", "card", "cardHover",
+        "border", "borderHover", "primary", "primarySoft", "accentBg",
+        "text", "muted", "divider", "grade5", "grade4", "grade3", "grade2", "replacedBg"
+      ],
+      "additionalProperties": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+    },
+    "effects": {
+      "type": "object",
+      "properties": {
+        "glassBlur": { "type": "number", "minimum": 0, "maximum": 40 },
+        "cardRadius": { "type": "number", "minimum": 6, "maximum": 32 },
+        "cardOpacity": { "type": "number", "minimum": 0.25, "maximum": 1 },
+        "ambientGlow": { "type": "boolean" }
+      }
+    },
+    "wallpaper": {
+      "type": "object",
+      "properties": {
+        "type": { "enum": ["none", "image", "video"] },
+        "url": { "type": "string" },
+        "opacity": { "type": "number", "minimum": 0.05, "maximum": 1 },
+        "playbackRate": { "type": "number", "minimum": 0.25, "maximum": 2 }
+      }
+    }
+  }
+}

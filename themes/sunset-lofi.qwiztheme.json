@@ -1,0 +1,43 @@
+{
+  "format": "qwiztheme",
+  "schemaVersion": 1,
+  "id": "sunset-lofi",
+  "name": "Sunset Lo-Fi",
+  "author": "idk1365",
+  "version": "1.0.0",
+  "description": "Тёплый вечерний закат с янтарными и коралловыми тонами",
+  "tags": ["dark", "warm", "lofi"],
+  "mode": "dark",
+  "colors": {
+    "bg1": "#1f1326",
+    "bg2": "#130b1a",
+    "sidebar": "#1b1022",
+    "card": "#2c1a36",
+    "cardHover": "#3a2247",
+    "border": "#573264",
+    "borderHover": "#fb7185",
+    "primary": "#fb7185",
+    "primarySoft": "#fda4af",
+    "accentBg": "#3d1e3b",
+    "text": "#fff1f2",
+    "muted": "#d4a6bc",
+    "divider": "#331d3d",
+    "grade5": "#4ade80",
+    "grade4": "#60a5fa",
+    "grade3": "#fbbf24",
+    "grade2": "#f87171",
+    "replacedBg": "#f59e0b"
+  },
+  "effects": {
+    "glassBlur": 16,
+    "cardRadius": 18,
+    "cardOpacity": 0.82,
+    "ambientGlow": true
+  },
+  "wallpaper": {
+    "type": "none",
+    "url": "",
+    "opacity": 0.35,
+    "playbackRate": 0.7
+  }
+}

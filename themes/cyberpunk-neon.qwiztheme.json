@@ -1,0 +1,43 @@
+{
+  "format": "qwiztheme",
+  "schemaVersion": 1,
+  "id": "cyberpunk-neon",
+  "name": "Cyberpunk Neon",
+  "author": "idk1365",
+  "version": "1.0.0",
+  "description": "Неоновая киберпанк-тема с глубоким стеклом и розово-голубыми акцентами",
+  "tags": ["dark", "neon", "glass"],
+  "mode": "dark",
+  "colors": {
+    "bg1": "#120724",
+    "bg2": "#06030f",
+    "sidebar": "#140a26",
+    "card": "#1e1038",
+    "cardHover": "#2a174d",
+    "border": "#582c8e",
+    "borderHover": "#ec4899",
+    "primary": "#ec4899",
+    "primarySoft": "#f472b6",
+    "accentBg": "#2b1246",
+    "text": "#fdf2f8",
+    "muted": "#c084fc",
+    "divider": "#2c164a",
+    "grade5": "#34d399",
+    "grade4": "#38bdf8",
+    "grade3": "#fbbf24",
+    "grade2": "#fb7185",
+    "replacedBg": "#fb923c"
+  },
+  "effects": {
+    "glassBlur": 18,
+    "cardRadius": 18,
+    "cardOpacity": 0.78,
+    "ambientGlow": true
+  },
+  "wallpaper": {
+    "type": "none",
+    "url": "",
+    "opacity": 0.35,
+    "playbackRate": 0.7
+  }
+}

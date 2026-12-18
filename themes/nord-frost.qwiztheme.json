@@ -1,0 +1,43 @@
+{
+  "format": "qwiztheme",
+  "schemaVersion": 1,
+  "id": "nord-frost",
+  "name": "Nord Frost",
+  "author": "idk1365",
+  "version": "1.0.0",
+  "description": "Спокойная арктическая палитра Nord для комфортной работы с текстами и оценками",
+  "tags": ["dark", "nord", "calm"],
+  "mode": "dark",
+  "colors": {
+    "bg1": "#2e3440",
+    "bg2": "#242933",
+    "sidebar": "#292e39",
+    "card": "#3b4252",
+    "cardHover": "#434c5e",
+    "border": "#4c566a",
+    "borderHover": "#88c0d0",
+    "primary": "#88c0d0",
+    "primarySoft": "#8fbcbb",
+    "accentBg": "#323d4d",
+    "text": "#eceff4",
+    "muted": "#aeb8cc",
+    "divider": "#3b4252",
+    "grade5": "#a3be8c",
+    "grade4": "#81a1c1",
+    "grade3": "#ebcb8b",
+    "grade2": "#bf616a",
+    "replacedBg": "#d08770"
+  },
+  "effects": {
+    "glassBlur": 14,
+    "cardRadius": 16,
+    "cardOpacity": 0.86,
+    "ambientGlow": true
+  },
+  "wallpaper": {
+    "type": "none",
+    "url": "",
+    "opacity": 0.35,
+    "playbackRate": 0.7
+  }
+}

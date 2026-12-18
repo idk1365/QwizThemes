@@ -1,0 +1,43 @@
+{
+  "format": "qwiztheme",
+  "schemaVersion": 1,
+  "id": "emerald-matrix",
+  "name": "Emerald Matrix",
+  "author": "idk1365",
+  "version": "1.0.0",
+  "description": "Тёмный изумрудный интерфейс с высокой контрастностью и свечением",
+  "tags": ["dark", "emerald", "tech"],
+  "mode": "dark",
+  "colors": {
+    "bg1": "#071710",
+    "bg2": "#030a07",
+    "sidebar": "#081c14",
+    "card": "#0d291d",
+    "cardHover": "#123828",
+    "border": "#1b543b",
+    "borderHover": "#10b981",
+    "primary": "#10b981",
+    "primarySoft": "#34d399",
+    "accentBg": "#0f3324",
+    "text": "#ecfdf5",
+    "muted": "#7ec4a5",
+    "divider": "#123325",
+    "grade5": "#34d399",
+    "grade4": "#38bdf8",
+    "grade3": "#fbbf24",
+    "grade2": "#f87171",
+    "replacedBg": "#fb923c"
+  },
+  "effects": {
+    "glassBlur": 14,
+    "cardRadius": 16,
+    "cardOpacity": 0.84,
+    "ambientGlow": true
+  },
+  "wallpaper": {
+    "type": "none",
+    "url": "",
+    "opacity": 0.35,
+    "playbackRate": 0.7
+  }
+}
